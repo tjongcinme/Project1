@@ -1,2 +1,2 @@
-# flutter_POS
+# flutter_pos
 Project1
